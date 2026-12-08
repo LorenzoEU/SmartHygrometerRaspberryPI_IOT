@@ -1,0 +1,11 @@
+# Stage 02 - KWS inference on Raspberry Pi (runtime only).
+# The training stack has its own requirements file under training/.
+
+adafruit-circuitpython-dht>=4.0.10
+numpy>=1.26,<2.0
+onnxruntime>=1.17,<2.0
+redis>=5.0,<6.0
+scipy>=1.11
+sounddevice>=0.4.6
+torch>=2.2,<2.6
+torchaudio>=2.2,<2.6

@@ -1,0 +1,9 @@
+# Stage 02 - training and ONNX export (Deepnote / workstation, not the Pi).
+# torch.onnx.export(..., dynamo=True) requires torch >= 2.5 and onnxscript.
+
+numpy>=1.26,<2.0
+onnx>=1.16
+onnxruntime>=1.17,<2.0
+onnxscript>=0.1
+torch>=2.5,<2.6
+torchaudio>=2.5,<2.6

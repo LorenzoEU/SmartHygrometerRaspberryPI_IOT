@@ -1,0 +1,11 @@
+# Stage 04 - integrated KWS + MQTT publisher (Raspberry Pi runtime).
+# Reuses the ONNX models from 02-kws-onnx/models.
+
+adafruit-circuitpython-dht>=4.0.10
+numpy>=1.26,<2.0
+onnxruntime>=1.17,<2.0
+paho-mqtt>=2.1,<3.0
+scipy>=1.11
+sounddevice>=0.4.6
+torch>=2.2,<2.6
+torchaudio>=2.2,<2.6

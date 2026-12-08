@@ -1,0 +1,48 @@
+# --- Secrets and local configuration ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Python environments and artifacts ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Runtime artifacts ---
+*.log
+logs/
+nohup.out
+*.pid
+*.tmp
+*.bak
+
+# --- Datasets (Mini Speech Commands is not redistributable) ---
+msc-dataset/
+msc-*/
+data/
+artifacts/
+
+# --- Intermediate ONNX export (final models are committed) ---
+Group3_Model32.onnx
+saved_models/
+
+# --- Submission archives ---
+*.zip
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

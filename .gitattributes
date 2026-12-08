@@ -1,0 +1,6 @@
+# Normalize text files to LF: the code targets Raspberry Pi OS.
+* text=auto eol=lf
+
+*.pdf binary
+*.onnx binary
+*.png binary

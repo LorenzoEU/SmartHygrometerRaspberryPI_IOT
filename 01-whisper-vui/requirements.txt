@@ -1,0 +1,11 @@
+# Stage 01 - Whisper VUI
+# Raspberry Pi 4, 2 GB RAM. torch/torchaudio aarch64 wheels are large:
+# keep swap enabled or install from piwheels.
+
+adafruit-circuitpython-dht>=4.0.10
+numpy>=1.26,<2.0
+redis>=5.0,<6.0
+sounddevice>=0.4.6
+torch>=2.2,<2.6
+torchaudio>=2.2,<2.6
+transformers>=4.40,<5.0
